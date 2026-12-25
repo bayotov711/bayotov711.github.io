@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91裂奇_91裂奇装备评测_91裂奇玩家社区</title>
+<meta name="description" content="91裂奇关注游戏装备与玩法解析，提供91裂奇装备评测、玩家社区讨论、版本更新资讯与实战数据，帮助玩家快速了解91裂奇。">
+<meta name="keywords" content="91裂奇,91裂奇装备,91裂奇玩法,91裂奇评测">
+<meta property="og:title" content="91裂奇_91裂奇装备评测_91裂奇玩家社区">
+<meta property="og:description" content="91裂奇装备评测与玩法解析，聚合玩家社区讨论、版本资讯与实战数据。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#12b5a6;
+  --brand-3:#f0573c;
+  --ink:#1b1d2a;
+  --ink-2:#4a5068;
+  --line:#e2e0f0;
+  --bg:#f6f5fc;
+  --bg-2:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(41,32,94,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:4.2rem 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:.7rem}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.86rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;width:44px;height:40px;cursor:pointer;font-size:1.1rem;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+.nav{display:flex;align-items:center;gap:1.6rem}
+.nav a{font-size:.94rem;color:var(--ink-2);padding:.35rem 0;position:relative;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--brand);transition:right .25s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand)}
+.nav a:hover::after,.nav a:focus-visible::after{right:0}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:4px}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+}
+.nav-cta:hover{background:#4a2ee0;color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#221a4f 0%,#3a2a8c 45%,#0f6f6a 100%);
+  color:#fff;padding:5.5rem 0 6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(255,255,255,.20),transparent 45%),
+             radial-gradient(circle at 12% 85%,rgba(18,181,166,.32),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2rem,4.6vw,3rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#8ef2e4}
+.hero p.lead{font-size:1.05rem;color:rgba(255,255,255,.86);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.78rem 1.6rem;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:#fff;color:#2a1f6b}
+.btn-primary:hover{background:#8ef2e4;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.7rem;color:#8ef2e4}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.75)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;margin-bottom:1rem}
+.hero-card h3{font-size:1.05rem;margin-bottom:.3rem}
+.hero-card p{font-size:.88rem;color:rgba(255,255,255,.78);margin:0}
+
+/* tags / filter */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+}
+.search input{border:0;outline:0;font-size:.9rem;width:11rem;background:transparent;color:var(--ink)}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem 1rem;font-size:.85rem;cursor:pointer}
+.search button:hover{background:#4a2ee0}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9c2f5}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eceaf8}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(27,29,42,.82);color:#fff;
+  font-size:.74rem;padding:.22rem .7rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#7b8098}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:#f1eefe;border-color:var(--brand);color:var(--brand);font-weight:600}
+.act.liked{color:var(--brand-3);border-color:#f8c7bd;background:#fef3f0}
+.empty{
+  display:none;text-align:center;padding:2.6rem;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty.show{display:block}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  transition:transform .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-4px);border-color:var(--brand)}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,#efeaff,#dff7f4);margin-bottom:1rem;
+}
+.feature h3{font-size:1.05rem;margin-bottom:.4rem}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.split-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.5rem,3vw,2rem)}
+.split p{color:var(--ink-2)}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--brand-2);color:#fff;font-size:.7rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;transition:.25s;
+}
+.news-item:hover{border-color:var(--brand);transform:translateX(4px)}
+.news-date{
+  background:#f1eefe;color:var(--brand);border-radius:10px;padding:.4rem .7rem;text-align:center;
+  font-weight:700;font-size:.78rem;line-height:1.3;min-width:64px;
+}
+.news-item h3{font-size:1rem;margin:0 0 .2rem}
+.news-item p{font-size:.86rem;color:var(--ink-2);margin:0}
+.news-tag{font-size:.76rem;color:var(--brand-2);border:1px solid #cdeee9;background:#eefaf8;border-radius:999px;padding:.2rem .7rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:820px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:1.1rem 1.3rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{color:var(--brand)}
+.qa button .sign{color:var(--brand);font-size:1.1rem;transition:transform .25s}
+.qa.open button .sign{transform:rotate(45deg)}
+.qa .ans{display:none;padding:0 1.3rem 1.1rem;color:var(--ink-2);font-size:.9rem}
+.qa.open .ans{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#5b3df5,#0f6f6a);color:#fff;border-radius:24px;padding:3rem 2.2rem;
+  text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.5rem,3.2vw,2rem)}
+.cta p{color:rgba(255,255,255,.85);max-width:38rem;margin:0 auto 1.6rem}
+.cta .btn-primary{color:#2a1f6b}
+
+/* footer */
+.site-footer{background:#1b1d2a;color:#c9cbe0;padding:3.2rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em}
+.site-footer p{font-size:.86rem;color:#9a9db8;margin:0 0 .8rem}
+.site-footer li{margin-bottom:.45rem;font-size:.86rem}
+.site-footer a:hover{color:#8ef2e4}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.10);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8b8ea9;
+}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:#1b1d2a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  transition:.28s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.28s;z-index:80;box-shadow:0 8px 22px rgba(91,61,245,.4);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:#4a2ee0;transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem}
+  .split{grid-template-columns:1fr;gap:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .section{padding:3rem 0}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;
+    gap:0;border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(41,32,94,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;
+  }
+  .nav.open{max-height:24rem;padding:.6rem 1.2rem 1.1rem}
+  .nav a{padding:.75rem 0;border-bottom:1px solid #f1effa}
+  .nav-cta{text-align:center;margin-top:.8rem;border-bottom:0 !important}
+  .hero{padding:3.4rem 0 4rem}
+  .search{margin-left:0;width:100%}
+  .search input{width:100%}
+  .filter-bar{gap:.55rem}
+  .news-item{grid-template-columns:auto 1fr;row-gap:.5rem}
+  .news-tag{grid-column:2}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:2.4rem 1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="91裂奇 首页">
+      <span class="logo-mark">91</span><span>91裂奇</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#equipment">装备评测</a>
+      <a href="#ways">玩法解析</a>
+      <a href="#news">版本资讯</a>
+      <a href="#about">关于91裂奇</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#join">加入社区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">91裂奇 · 装备与玩法研究所</span>
+        <h1>91裂奇：把每一件<em>装备</em>与每一种<em>玩法</em>讲明白</h1>
+        <p class="lead">91裂奇致力于为玩家提供可核对的装备数据、实战打法拆解与版本更新解读。我们不做空洞的结论，而是把每一次测试记录、每一套配装思路与每一场对局复盘完整地摊开在你面前。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#equipment">查看装备评测</a>
+          <a class="btn btn-ghost" href="#join">进入玩家社区</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,280+</strong><span>累计装备评测条目</span></div>
+          <div><strong>340</strong><span>场实战数据复盘</span></div>
+          <div><strong>46,000+</strong><span>社区玩家共同维护</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="91裂奇玩家在屏幕前分析装备数据与战斗记录" loading="lazy" width="900" height="560">
+        <h3>本周焦点：裂变核心配装方案</h3>
+        <p>围绕裂变核心构建的三套主流配装，分别对应爆发、续航与团队支援场景，实测伤害曲线与容错率均有记录。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="equipment">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">装备评测</span>
+        <h2>91裂奇装备评测：用数据说话</h2>
+        <p>以下条目均基于同一版本、同一测试环境下的多轮实测。可按标签筛选，也可直接搜索装备名称或关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="装备标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="爆发">爆发</button>
+        <button class="chip" data-filter="续航">续航</button>
+        <button class="chip" data-filter="辅助">辅助</button>
+        <button class="chip" data-filter="稀有">稀有</button>
+        <div class="search">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索装备</label>
+          <input id="searchInput" type="search" placeholder="搜索装备或玩法…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="爆发 稀有">
+          <div class="card-media">
+            <span class="badge">爆发 · 稀有</span>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="91裂奇裂变核心装备外观与能量纹理特写" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>裂变核心 · 瞬爆型</h3>
+            <p>短窗期内输出最高的选择，起手三秒即可完成一轮完整伤害循环，适合节奏偏快的对局。</p>
+            <div class="card-meta"><span>实测 12 轮</span><span>·</span><span>2026-12-18</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">128</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="续航 稀有">
+          <div class="card-media">
+            <span class="badge">续航 · 稀有</span>
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="91裂奇续航型装备在长时间战斗中保持稳定输出" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>裂变核心 · 续流型</h3>
+            <p>牺牲部分峰值换取极低的冷却空窗，长时间拉扯战中表现稳定，是新手最容易上手的方案。</p>
+            <div class="card-meta"><span>实测 9 轮</span><span>·</span><span>2026-12-15</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">96</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="辅助">
+          <div class="card-media">
+            <span class="badge">辅助</span>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="91裂奇辅助型装备为队友提供增益与控制" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>裂变核心 · 支援型</h3>
+            <p>为队伍提供范围增益与短控，团队协作场景下收益远超单体输出，组队玩家强烈推荐。</p>
+            <div class="card-meta"><span>实测 7 轮</span><span>·</span><span>2026-12-11</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">74</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="爆发 辅助">
+          <div class="card-media">
+            <span class="badge">爆发 · 辅助</span>
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="91裂奇混合型装备兼顾爆发与团队增益" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>裂变核心 · 混编型</h3>
+            <p>在爆发与增益之间取折中方案，适合单双人混排环境，对操作容错有一定要求。</p>
+            <div class="card-meta"><span>实测 10 轮</span><span>·</span><span>2026-12-07</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">83</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="续航 爆发">
+          <div class="card-media">
+            <span class="badge">续航 · 爆发</span>
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=70" alt="91裂奇双通道装备在副本中的能量循环演示" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>裂变核心 · 双通道</h3>
+            <p>通过双通道能量分配实现爆发后快速回充，副本清场效率突出，但操作门槛相对较高。</p>
+            <div class="card-meta"><span>实测 8 轮</span><span>·</span><span>2026-12-03</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">112</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="稀有 辅助">
+          <div class="card-media">
+            <span class="badge">稀有 · 辅助</span>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="91裂奇稀有辅助装备的芯片结构与属性面板" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>裂变核心 · 护盾型</h3>
+            <p>提供短时护盾与减伤，关键时刻能救下全队，是高压副本环境中的稀缺选择。</p>
+            <div class="card-meta"><span>实测 6 轮</span><span>·</span><span>2026-11-29</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">67</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的装备条目，换个关键词或清除筛选试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="ways" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">玩法解析</span>
+        <h2>91裂奇玩法解析：从入门到精通的四条路径</h2>
+        <p>装备只是起点，真正决定表现的是节奏、站位与资源分配。我们把常见打法拆成四条可复用的路径。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">⚡</div>
+          <h3>开局节奏</h3>
+          <p>前三分钟的资源取舍决定整局走向。建议优先完成一轮完整循环再考虑扩张，避免半途断档导致输出真空。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🛡️</div>
+          <h3>站位与走位</h3>
+          <p>在狭窄地形中保持斜向站位，既能减少被范围技能覆盖的概率，也便于随时切入支援队友。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🎯</div>
+          <h3>目标优先级</h3>
+          <p>面对多目标时，优先处理具备增益或复活能力的单位，其收益通常高于单纯追求血量更厚的目标。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🔄</div>
+          <h3>复盘方法</h3>
+          <p>每局结束后记录三件事：关键技能命中率、资源空窗时长与阵亡原因。坚持两周，判断会明显更准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container split">
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="91裂奇研究团队成员在讨论装备测试数据图表" loading="lazy" width="900" height="620">
+      </div>
+      <div>
+        <span class="eyebrow">关于我们</span>
+        <h2>91裂奇为什么值得被信任</h2>
+        <p>91裂奇由一群长期在一线对局中的玩家共同维护。我们坚持记录原始数据，公开测试环境与样本数量，让每一条结论都能被复现。</p>
+        <ul class="checklist">
+          <li>所有装备条目注明实测轮次与测试环境，拒绝拍脑袋评级。</li>
+          <li>玩法解析附带失败案例，说明这套打法在什么情况下不成立。</li>
+          <li>版本更新后 48 小时内完成受影响条目的复核与标注。</li>
+          <li>社区成员可提交勘误，经复核后署名更新至正文。</li>
+        </ul>
+        <a class="btn btn-primary" href="#join" style="background:var(--brand);color:#fff;margin-top:1rem">加入91裂奇社区</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">版本资讯</span>
+        <h2>91裂奇近期动态与版本观察</h2>
+        <p>记录影响装备强度与玩法选择的变动，帮助你提前调整配装与打法思路。</p>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <div class="news-date">12<br>18</div>
+          <div>
+            <h3>裂变核心能量回复机制微调</h3>
+            <p>回复间隔由固定值改为随等级递增，续航型装备的相对优势进一步扩大，爆发型需重新规划循环节点。</p>
+          </div>
+          <span class="news-tag">机制调整</span>
+        </div>
+        <div class="news-item">
+          <div class="news-date">12<br>11</div>
+          <div>
+            <h3>高压副本新增三层减伤环境</h3>
+            <p>新增环境下护盾型装备的生存价值上升，团队配置中建议至少保留一名支援位。</p>
+          </div>
+          <span class="news-tag">副本更新</span>
+        </div>
+        <div class="news-item">
+          <div class="news-date">12<br>04</div>
+          <div>
+            <h3>社区实测样本突破四万条</h3>
+            <p>91裂奇社区累计提交实测数据超过四万条，装备强度排序的置信度显著提升。</p>
+          </div>
+          <span class="news-tag">社区动态</span>
+        </div>
+        <div class="news-item">
+          <div class="news-date">11<br>26</div>
+          <div>
+            <h3>稀有装备获取路径整理发布</h3>
+            <p>我们梳理了当前版本稀有装备的稳定获取路径与平均耗时，供有明确目标的玩家参考。</p>
+          </div>
+          <span class="news-tag">攻略发布</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>91裂奇常见问题解答</h2>
+        <p>点击问题展开答案，涵盖数据来源、配装选择与社区参与方式。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button type="button" aria-expanded="false">91裂奇的装备数据是如何产生的？<span class="sign">+</span></button>
+          <div class="ans">所有条目均在同一版本、同一测试环境下完成多轮实测，记录伤害曲线、冷却空窗与容错率，样本数量与测试环境均标注在卡片中。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">新手应该先看哪一类型的装备？<span class="sign">+</span></button>
+          <div class="ans">建议从续流型装备入手。它的冷却空窗最短，容错率高，能让你先熟悉整体节奏，再逐步切换到爆发型方案。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">版本更新后数据会同步更新吗？<span class="sign">+</span></button>
+          <div class="ans">会。版本更新后四十八小时内完成受影响条目的复核，并在卡片日期上标注最新复核时间，方便你判断信息时效。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">我可以提交自己的测试结果吗？<span class="sign">+</span></button>
+          <div class="ans">可以。社区成员可提交带测试环境的完整记录，经复核通过后会署名更新至对应条目，并同步到版本资讯中。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" style="padding-top:0">
+    <div class="container">
+      <div class="cta">
+        <h2>加入91裂奇社区，一起把数据做扎实</h2>
+        <p>无论你是刚接触装备系统的新手，还是已经在高压副本中磨练多时的老玩家，这里都有一份属于你的实测记录。提交你的数据，让下一位玩家少走弯路。</p>
+        <button class="btn btn-primary" type="button" id="joinBtn">立即加入社区</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>91裂奇</h4>
+        <p>91裂奇是一个专注装备评测与玩法解析的玩家社区，坚持公开数据来源、标注实测环境，让每一次配装选择都有据可依。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#equipment">装备评测</a></li>
+          <li><a href="#ways">玩法解析</a></li>
+          <li><a href="#news">版本资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区参与</h4>
+        <ul>
+          <li><a href="#join">提交实测数据</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#news">勘误与更新</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>邮箱：hello@91lieqi.example</li>
+          <li>更新时间：2026-12-24</li>
+          <li>内容以当前版本实测为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91裂奇 · 装备评测与玩家社区</span>
+      <span>91裂奇装备评测 · 91裂奇玩法解析 · 91裂奇玩家社区</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91裂奇",
+  "alternateName":"91裂奇装备评测社区",
+  "url":"https://www.91lieqi.example/",
+  "description":"91裂奇提供装备评测、玩法解析、版本资讯与玩家社区讨论，帮助玩家快速了解91裂奇装备与打法。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"91裂奇",
+    "url":"https://www.91lieqi.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰';
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyState=document.getElementById('emptyState');
+  var searchInput=document.getElementById('searchInput');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.textContent||'').toLowerCase();
+      var matchTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchKw=(kw==='')||text.indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var kw=searchInput.value.trim();
+    toast(kw?('已筛选：'+kw):'已显示全部装备');
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var count=parseInt(num.textContent,10);
+      var on=btn.classList.toggle('liked');
+      num.textContent=on?count+1:count-1;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      if(on) toast('已点赞，感谢支持');
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      toast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var qa=btn.parentElement;
+      var open=qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 加入社区 */
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    toast('社区入口已开放，欢迎提交你的实测数据');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
