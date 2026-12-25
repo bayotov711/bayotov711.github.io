@@ -1,0 +1,1004 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一软装下载官网_软装设计软件下载_九一软装客户端</title>
+<meta name="description" content="九一软装下载官网提供软装设计方案软件与客户端下载，涵盖户型导入、材质搭配、报价清单与方案导出，支持Windows与云端同步，设计师入门到进阶一站完成。">
+<meta name="keywords" content="九一软装,九一软装下载官网,软装设计软件,九一软装客户端">
+<link rel="canonical" href="https://www.jiuyi-ruanzhuang.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="九一软装下载官网_软装设计软件下载_九一软装客户端">
+<meta property="og:description" content="九一软装下载官网，提供软装设计软件与客户端下载、户型导入、材质搭配、报价清单与方案导出。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#143f5e;
+  --brand-light:#e8f1f7;
+  --accent:#d98324;
+  --accent-soft:#fdf0df;
+  --ink:#1c2b36;
+  --ink-soft:#4a5c6a;
+  --line:#d7e2ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,52,76,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block;border-radius:10px;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid rgba(217,131,36,.55);outline-offset:3px;border-radius:6px;}
+ul,ol{padding-left:1.15em;}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.65rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#2f86bd);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:42px;height:38px;border:1px solid var(--line);background:#fff;
+  border-radius:10px;cursor:pointer;color:var(--brand-dark);font-size:1.1rem;
+}
+.nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  padding:.42rem .7rem;border-radius:8px;font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);}
+.nav a.is-active{background:var(--brand);color:#fff;}
+.header-cta{
+  background:var(--accent);color:#fff;padding:.5rem 1rem;border-radius:99px;
+  font-weight:700;font-size:.92rem;white-space:nowrap;transition:transform .18s,box-shadow .18s;
+}
+.header-cta:hover{color:#fff;transform:translateY(-1px);box-shadow:0 8px 18px rgba(217,131,36,.35);}
+.search-box{position:relative;flex:1 1 200px;max-width:280px;}
+.search-box input{
+  width:100%;padding:.48rem .8rem .48rem 2.1rem;border:1px solid var(--line);border-radius:99px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box::before{content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:1rem;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(160deg,#0f3247 0%,#1f5f8b 55%,#2b78a8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.16),transparent 42%);
+}
+.hero .wrap{position:relative;z-index:2;padding:3.6rem 0 3.2rem;}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.22rem .8rem;border-radius:99px;font-size:.82rem;letter-spacing:.04em;
+}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.55rem);line-height:1.3;margin:.9rem 0 .8rem;font-weight:800;}
+.hero p{color:#dbe9f3;font-size:1rem;max-width:34em;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.68rem 1.35rem;border-radius:99px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:all .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c0721a;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.85rem;color:#c3dcec;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:.9rem;backdrop-filter:blur(4px);
+}
+.hero-card figcaption{font-size:.82rem;color:#d5e8f4;margin-top:.55rem;text-align:center;}
+.figure-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,50,71,.72);color:#fff;
+  font-size:.76rem;padding:.2rem .6rem;border-radius:99px;
+}
+.hero-fig{position:relative;border-radius:16px;overflow:hidden;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:44em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;line-height:1.35;color:var(--brand-dark);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+
+/* Feature grid */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 1px 0 rgba(255,255,255,.7);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2e2;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.card .ico{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.1rem;font-weight:800;margin-bottom:.6rem;
+}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.36rem .95rem;border-radius:99px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-hint{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0;}
+
+/* Modules */
+.module{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.module:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.module img{aspect-ratio:16/10;object-fit:cover;width:100%;border-radius:0;}
+.module-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.module-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.module-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.tagline{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.2rem;}
+.tag{font-size:.75rem;background:var(--brand-light);color:var(--brand);padding:.15rem .55rem;border-radius:6px;font-weight:600;}
+.module-foot{display:flex;align-items:center;gap:.6rem;margin-top:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:.28rem .75rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b56712;font-weight:700;}
+.fav-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.28rem .8rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand);}
+.fav-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Download panel */
+.download{background:linear-gradient(150deg,#eaf3f9,#f8fbfd);}
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start;}
+.dl-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.dl-item{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.8rem 0;border-bottom:1px dashed var(--line);
+}
+.dl-item:last-child{border-bottom:none;}
+.dl-item h3{margin:0;font-size:.98rem;color:var(--brand-dark);}
+.dl-item small{color:var(--ink-soft);font-size:.82rem;}
+.dl-btn{
+  background:var(--brand);color:#fff;border:none;border-radius:9px;padding:.45rem .9rem;
+  font-size:.86rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .2s;
+}
+.dl-btn:hover{background:var(--brand-dark);}
+.dl-btn.done{background:#2c8a5a;}
+.checks{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.5rem;}
+.checks li{display:flex;gap:.5rem;color:var(--ink-soft);font-size:.92rem;}
+.checks li::before{content:"✓";color:var(--brand);font-weight:800;}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step h3{margin:.1rem 0 .45rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.step .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--accent-soft);color:#b56712;font-weight:800;margin-bottom:.5rem;
+}
+
+/* News / article list */
+.news-list{display:grid;gap:.9rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;display:grid;gap:.3rem;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#b9d2e2;box-shadow:var(--shadow);}
+.news-item h3{margin:0;font-size:1rem;color:var(--brand-dark);}
+.news-item .meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.9rem;flex-wrap:wrap;}
+.news-item p{margin:.2rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+.news-detail{font-size:.9rem;color:var(--ink-soft);border-left:3px solid var(--brand-light);padding-left:.8rem;margin-top:.4rem;}
+.news-item .more-btn{
+  justify-self:start;margin-top:.4rem;border:none;background:none;color:var(--brand);
+  font-size:.86rem;font-weight:700;cursor:pointer;padding:.1rem 0;
+}
+.news-item .more-btn:hover{color:var(--accent);}
+
+/* FAQ */
+.faq{max-width:52rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.7rem;padding:.2rem .2rem;overflow:hidden;
+}
+.faq details[open]{border-color:#b9d2e2;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;color:var(--brand-dark);font-size:.97rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800;font-size:1.05rem;}
+.faq details[open] summary::after{content:"－";}
+.faq .answer{padding:0 1rem 1rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#143f5e,#1f5f8b);color:#fff;border-radius:18px;
+  padding:2.1rem 1.6rem;display:grid;gap:1rem;grid-template-columns:1.3fr auto;align-items:center;
+}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.2rem,2.2vw,1.6rem);color:#fff;}
+.cta-band p{margin:0;color:#cfe3f0;font-size:.94rem;}
+.cta-band .btn-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+
+/* Footer */
+.site-footer{background:#12324a;color:#c9dce8;padding:2.4rem 0 1.4rem;margin-top:1.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .6rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .5rem;color:#a9c4d6;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem;}
+.site-footer a{color:#bcd6e6;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.83rem;color:#8faec4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#12324a;color:#fff;padding:.6rem 1.1rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(15,38,55,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal.show{display:grid;}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.4rem;width:min(100%,420px);box-shadow:0 20px 50px rgba(10,30,45,.35);
+}
+.modal-box h3{margin:0 0 .5rem;color:var(--brand-dark);font-size:1.05rem;}
+.modal-box p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-soft);}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+.modal-actions .btn{padding:.5rem 1rem;font-size:.88rem;}
+.btn-light{background:var(--brand-light);color:var(--brand-dark);}
+.btn-light:hover{background:#d7e7f1;color:var(--brand-dark);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(20,63,94,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .dl-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .header-bar{flex-wrap:wrap;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    gap:.15rem;padding:.5rem 0 .8rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .7rem;}
+  .search-box{max-width:100%;order:5;flex:1 1 100%;margin-top:.5rem;}
+  .hero .wrap{padding:2.4rem 0 2.2rem;}
+  .hero-stats{gap:1.2rem;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (max-width:480px){
+  .header-cta{padding:.42rem .8rem;font-size:.85rem;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .dl-item{flex-direction:column;align-items:flex-start;gap:.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      九一软装下载官网
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features">核心功能</a>
+      <a href="#modules">场景模块</a>
+      <a href="#download">下载中心</a>
+      <a href="#flow">安装流程</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="search" id="moduleSearch" placeholder="搜索模块：客厅/卧室/灯光" aria-label="搜索软装模块">
+    </div>
+
+    <a class="header-cta" href="#download">立即下载</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">软装设计 · 客户端下载 · 云端同步</span>
+          <h1 id="heroTitle">九一软装下载官网：让软装方案从构思到落地更顺</h1>
+          <p>九一软装下载官网集中提供软装设计软件与客户端下载，覆盖户型导入、色彩搭配、家具饰品排布、灯光氛围模拟与报价清单导出。无论你是独立设计师还是家装门店，都能在一套工具里完成从量房数据到方案交付的完整链路。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download">下载九一软装客户端</a>
+            <a class="btn btn-ghost" href="#modules">查看场景模块</a>
+          </div>
+          <div class="hero-stats">
+            <div><b>860+</b><span>常用软装素材分类</span></div>
+            <div><b>12分钟</b><span>平均完成一套方案</span></div>
+            <div><b>双端同步</b><span>桌面端与网页端联动</span></div>
+          </div>
+        </div>
+        <figure class="hero-card">
+          <div class="hero-fig">
+            <span class="figure-tag">软装方案工作区</span>
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="九一软装软件中完成的客厅软装搭配方案效果图" loading="eager">
+          </div>
+          <figcaption>九一软装客户端内附带的客厅方案模板，可直接替换家具与饰品。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Core Features</span>
+        <h2 id="featTitle">九一软装下载官网的六大核心能力</h2>
+        <p>从第一张平面图到最后一份报价单，九一软装把设计流程拆成可复用、可检查的步骤，降低反复沟通和返工的成本。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">户</div>
+          <h3>户型导入</h3>
+          <p>支持手动绘制、图片描图与主流户型文件导入，自动识别墙体与开间，量房尺寸一键生成空间底图，避免重复录入。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">色</div>
+          <h3>色彩与材质搭配</h3>
+          <p>内置两百余组风格色卡与常见饰面材质，选择主色后自动推荐辅色与点缀色，软装配色不再凭感觉。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">布</div>
+          <h3>家具饰品排布</h3>
+          <p>拖拽式摆放沙发、茶几、灯具与挂画，实时显示间距参考线与通道宽度，兼顾视觉比例与实际可行走空间。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">光</div>
+          <h3>灯光氛围模拟</h3>
+          <p>分时段模拟自然光与人工照明，直观查看不同色温下的空间氛围，帮助确定主灯与氛围灯的组合方式。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">单</div>
+          <h3>报价清单导出</h3>
+          <p>方案中的每个单品自动汇总到清单，可勾选品牌与价格区间，导出表格供甲方核对，减少后期增项争议。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">云</div>
+          <h3>云端方案同步</h3>
+          <p>九一软装客户端与网页端实时同步项目，外出沟通时用平板即可打开最新版本，修改记录可回溯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" aria-labelledby="modTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Scene Modules</span>
+        <h2 id="modTitle">按空间划分的软装场景模块</h2>
+        <p>每个模块自带套系推荐与尺寸约束，下载九一软装后即可直接套用，也可以作为灵感的起点继续调整。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="场景模块筛选">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="客厅" role="tab" aria-selected="false">客厅</button>
+        <button class="chip" data-filter="卧室" role="tab" aria-selected="false">卧室</button>
+        <button class="chip" data-filter="餐厨" role="tab" aria-selected="false">餐厨</button>
+        <button class="chip" data-filter="办公" role="tab" aria-selected="false">办公</button>
+      </div>
+
+      <div class="grid grid-3" id="moduleGrid">
+
+        <article class="module reveal" data-cat="客厅">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="暖色调客厅软装模块中的布艺沙发与落地灯搭配" loading="lazy">
+          <div class="module-body">
+            <h3>暖调客厅套系</h3>
+            <p>以奶油布艺沙发与木色茶几为主，配合落地灯和编织地毯，适合日常放松与会客兼具的客厅空间。</p>
+            <div class="tagline"><span class="tag">客厅</span><span class="tag">暖色系</span><span class="tag">布艺</span></div>
+            <div class="module-foot">
+              <button class="like-btn" data-count="128" aria-label="点赞暖调客厅套系">赞 <span>128</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="module reveal" data-cat="卧室">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="卧室软装模块中的床品与床头壁灯组合效果" loading="lazy">
+          <div class="module-body">
+            <h3>静谧卧室套系</h3>
+            <p>低饱和床品搭配床头壁灯与遮光帘，强调睡眠环境的安静与柔和，支持尺寸按床头柜宽度自动适配。</p>
+            <div class="tagline"><span class="tag">卧室</span><span class="tag">睡眠氛围</span><span class="tag">柔和</span></div>
+            <div class="module-foot">
+              <button class="like-btn" data-count="96" aria-label="点赞静谧卧室套系">赞 <span>96</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="module reveal" data-cat="餐厨">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="餐厨软装模块中的餐桌椅与吊灯排布方案" loading="lazy">
+          <div class="module-body">
+            <h3>轻食餐厨套系</h3>
+            <p>细腿餐桌配编藤餐椅，吊灯高度按桌面自动计算，兼顾用餐照明与空间留白，适合开放式餐厨。</p>
+            <div class="tagline"><span class="tag">餐厨</span><span class="tag">吊灯</span><span class="tag">轻材质</span></div>
+            <div class="module-foot">
+              <button class="like-btn" data-count="74" aria-label="点赞轻食餐厨套系">赞 <span>74</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="module reveal" data-cat="办公">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="居家办公区软装模块中的书桌与收纳架配置" loading="lazy">
+          <div class="module-body">
+            <h3>居家办公套系</h3>
+            <p>桌面深度与座椅靠背高度可按使用时长推荐，附加线材收纳与台灯位置建议，减少长时间伏案的疲劳。</p>
+            <div class="tagline"><span class="tag">办公</span><span class="tag">书桌</span><span class="tag">收纳</span></div>
+            <div class="module-foot">
+              <button class="like-btn" data-count="61" aria-label="点赞居家办公套系">赞 <span>61</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="module reveal" data-cat="客厅">
+          <img src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="现代客厅软装模块中的组合单椅与墙面挂画" loading="lazy">
+          <div class="module-body">
+            <h3>现代简约客厅</h3>
+            <p>以线形单椅与几何挂画构成视觉重心，墙面留白比例可调，适合面积不大但需要层次感的客厅。</p>
+            <div class="tagline"><span class="tag">客厅</span><span class="tag">简约</span><span class="tag">挂画</span></div>
+            <div class="module-foot">
+              <button class="like-btn" data-count="88" aria-label="点赞现代简约客厅">赞 <span>88</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="module reveal" data-cat="卧室">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="儿童卧室软装模块中的学习角与收纳柜搭配" loading="lazy">
+          <div class="module-body">
+            <h3>儿童成长卧室</h3>
+            <p>预留学习角与玩具收纳区，家具边角以圆角为主，配色可随年龄段切换，方便后期局部更换。</p>
+            <div class="tagline"><span class="tag">卧室</span><span class="tag">儿童</span><span class="tag">收纳</span></div>
+            <div class="module-foot">
+              <button class="like-btn" data-count="53" aria-label="点赞儿童成长卧室">赞 <span>53</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的模块，试试切换分类或更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="download" class="download" aria-labelledby="dlTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Download Center</span>
+        <h2 id="dlTitle">九一软装客户端下载中心</h2>
+        <p>选择系统版本获取安装包，安装完成后登录账号即可同步云端方案。下载前建议关闭重复运行的旧版本。</p>
+      </div>
+
+      <div class="dl-grid">
+        <div class="dl-list reveal">
+          <div class="dl-item">
+            <div>
+              <h3>Windows 客户端</h3>
+              <small>适配 Windows 10 及以上 · 约 218MB</small>
+            </div>
+            <button class="dl-btn" data-app="Windows 客户端">下载</button>
+          </div>
+          <div class="dl-item">
+            <div>
+              <h3>macOS 客户端</h3>
+              <small>适配 macOS 12 及以上 · 约 236MB</small>
+            </div>
+            <button class="dl-btn" data-app="macOS 客户端">下载</button>
+          </div>
+          <div class="dl-item">
+            <div>
+              <h3>平板端浏览器版</h3>
+              <small>免安装，扫码登录即用 · 支持方案查看</small>
+            </div>
+            <button class="dl-btn" data-app="平板端浏览器版">获取链接</button>
+          </div>
+          <div class="dl-item">
+            <div>
+              <h3>离线素材包</h3>
+              <small>家具饰品素材与风格色卡 · 约 1.2GB</small>
+            </div>
+            <button class="dl-btn" data-app="离线素材包">下载</button>
+          </div>
+        </div>
+
+        <div class="dl-list reveal">
+          <h3 style="margin-top:0;color:var(--brand-dark);font-size:1.05rem;">下载前请确认</h3>
+          <p style="color:var(--ink-soft);font-size:.93rem;margin:.4rem 0 0;">九一软装客户端对硬件要求不高，普通办公电脑即可流畅运行。以下配置经过验证，可减少打开大户型方案时的卡顿。</p>
+          <ul class="checks">
+            <li>系统为 Windows 10 / macOS 12 或更高版本</li>
+            <li>内存建议 8GB 以上，独立显卡体验更佳</li>
+            <li>预留 5GB 以上磁盘空间用于缓存与素材</li>
+            <li>安装时保持网络畅通，便于同步账号配置</li>
+            <li>如遇安装中断，可重新下载安装包覆盖安装</li>
+          </ul>
+          <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap;">
+            <button class="btn btn-primary" id="copyLinkBtn">复制下载页链接</button>
+            <button class="btn btn-light" id="reportBtn">反馈下载问题</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Getting Started</span>
+        <h2 id="flowTitle">四步完成九一软装的首次使用</h2>
+        <p>安装完成后按以下顺序操作，通常半小时内可以产出一份可交付的软装方案初稿。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>安装与登录</h3>
+          <p>双击安装包按提示完成安装，使用手机号注册并登录，首次登录会自动加载推荐模板库。</p>
+        </article>
+        <article class="step reveal">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>导入户型底图</h3>
+          <p>上传量房图片或手动绘制墙体，设定层高与门窗位置，系统生成可编辑的空间平面。</p>
+        </article>
+        <article class="step reveal">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>选择风格与模块</h3>
+          <p>确定整体风格后套用对应场景模块，再逐个替换家具、灯具与饰品，实时查看搭配效果。</p>
+        </article>
+        <article class="step reveal">
+          <span class="num" aria-hidden="true">4</span>
+          <h3>导出方案与清单</h3>
+          <p>一键导出效果图、平面布置图与报价清单，也可生成分享链接发给甲方确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">News &amp; Notes</span>
+        <h2 id="newsTitle">九一软装动态与使用心得</h2>
+        <p>围绕版本更新、素材扩充与设计方法整理的内容，帮助使用者更快熟悉九一软装下载官网的各项能力。</p>
+      </div>
+
+      <div class="news-list">
+
+        <article class="news-item reveal">
+          <h3>九一软装客户端 2026 冬季版本发布</h3>
+          <div class="meta"><span>2026年12月18日</span><span>版本更新</span></div>
+          <p>本次更新优化了大户型方案的加载速度，并新增灯光分时段模拟的夜间模式。</p>
+          <div class="news-detail" hidden>新版本中，墙体与家具的拾取优先级重新排序，拖拽摆放时误选概率明显下降。夜间模式会按客厅、卧室分别给出色温建议，方便做睡前空间的氛围布置。已有用户在更新后反馈，导出报价清单的核对时间缩短了近一半。</div>
+          <button class="more-btn" type="button">展开详情</button>
+        </article>
+
+        <article class="news-item reveal">
+          <h3>素材库扩容：新增 60 组编织与藤艺饰品</h3>
+          <div class="meta"><span>2026年11月30日</span><span>素材动态</span></div>
+          <p>围绕自然材质与轻量感，补充了餐厨与阳台场景可用的编织类单品。</p>
+          <div class="news-detail" hidden>编织与藤艺材质在近两年的软装方案中出现频率较高，本次新增的六十组饰品覆盖收纳篮、餐垫、灯罩与挂饰，均标注了实际尺寸，可直接按比例放入平面布置。搭配时建议与深色木质家具错开使用，避免整体显得沉闷。</div>
+          <button class="more-btn" type="button">展开详情</button>
+        </article>
+
+        <article class="news-item reveal">
+          <h3>软装配色的三个常见误区</h3>
+          <div class="meta"><span>2026年11月12日</span><span>设计方法</span></div>
+          <p>把点缀色用在大件家具上、墙面与地面对比过强，都会让空间显得局促。</p>
+          <div class="news-detail" hidden>常见做法是先定墙面与地面的中性基底，再把饱和度较高的颜色留在抱枕、花瓶等可更换的小件上。九一软装提供的色卡推荐正是基于这一思路：主色覆盖大面积，辅色承担过渡，点缀色只占很小比例。若已经确定了大件颜色，可用饰品反推墙面明度。</div>
+          <button class="more-btn" type="button">展开详情</button>
+        </article>
+
+        <article class="news-item reveal">
+          <h3>如何用一份清单减少后期增项争议</h3>
+          <div class="meta"><span>2026年10月26日</span><span>使用心得</span></div>
+          <p>方案阶段把尺寸、数量与品牌区间写进清单，比事后解释更有效。</p>
+          <div class="news-detail" hidden>在九一软装客户端中，每个摆放进平面的单品都会自动进入清单表，设计师可以勾选是否纳入报价、是否标注替代品牌。交付时把清单与效果图一并发出，甲方对数量与规格的疑问会集中在一处，后续调整也能对应到具体行项。</div>
+          <button class="more-btn" type="button">展开详情</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于九一软装下载官网的常见问题</h2>
+        <p>你可能关心的安装、账号与素材问题，都可以在下方找到说明。</p>
+      </div>
+
+      <div class="faq reveal">
+        <details>
+          <summary>九一软装客户端是免费下载的吗？</summary>
+          <div class="answer">客户端本身可免费下载并安装，基础户型编辑与方案查看功能不收费。素材库与清单导出等进阶能力按账号权益开放，首次登录可体验推荐模板的全部内容。</div>
+        </details>
+        <details>
+          <summary>安装包下载后无法运行怎么办？</summary>
+          <div class="answer">先确认系统版本是否满足要求，再检查安装包是否完整。若仍无法启动，可通过下载中心的反馈入口提交系统信息，我们会在工作日内回复排查建议。</div>
+        </details>
+        <details>
+          <summary>不同电脑之间的方案能同步吗？</summary>
+          <div class="answer">同一账号登录后，项目会同步到云端。换机时打开项目列表即可看到最新版本，修改历史也会保留，便于对比不同阶段的方案。</div>
+        </details>
+        <details>
+          <summary>可以导入自己拍的量房照片吗？</summary>
+          <div class="answer">支持上传量房照片作为描图底图，在照片上标记墙体转角与门窗位置后生成平面。尺寸数值需手动确认，系统会给出常见开间的参考范围供校对。</div>
+        </details>
+        <details>
+          <summary>导出的清单能直接发给甲方吗？</summary>
+          <div class="answer">导出的表格包含品名、数量、尺寸与价格区间，可直接发送。建议同时附上效果图与平面布置图，方便对方对照空间位置确认。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="ctaTitle">现在下载九一软装，从第一个客厅方案开始</h2>
+          <p>注册账号即可同步云端项目，后续版本更新在客户端内自动提示，无需重复寻找安装包。</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#download">前往下载中心</a>
+          <button class="btn btn-ghost" id="shareBtn">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>九一软装下载官网</h3>
+        <p>九一软装下载官网专注软装设计工具的客户端发布与使用支持，提供场景模块、素材更新与方案导出服务，帮助设计师把想法稳定地落到图纸与清单上。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#modules">场景模块</a></li>
+          <li><a href="#download">下载中心</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>下载与支持</h3>
+        <ul>
+          <li><a href="#download">Windows 客户端下载</a></li>
+          <li><a href="#download">macOS 客户端下载</a></li>
+          <li><a href="#flow">安装使用流程</a></li>
+          <li><a href="#news">版本更新动态</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一软装下载官网 · 页面信息更新于 2026年12月24日</span>
+      <span>软装设计软件 · 客户端下载 · 方案导出</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">反馈下载问题</h3>
+    <p>请简单描述下载或安装时遇到的问题，我们会根据系统信息给出排查建议。</p>
+    <div class="modal-actions">
+      <button class="btn btn-light" data-close-modal>稍后再说</button>
+      <button class="btn btn-primary" data-send-feedback>提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九一软装下载官网",
+  "url": "https://www.jiuyi-ruanzhuang.example/",
+  "description": "九一软装下载官网提供软装设计方案软件与客户端下载，支持户型导入、材质搭配、报价清单导出与云端同步。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九一软装",
+    "url": "https://www.jiuyi-ruanzhuang.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuyi-ruanzhuang.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+      }
+    });
+  });
+
+  /* favourite */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏，可在方案中随时调用' : '已取消收藏');
+    });
+  });
+
+  /* filter chips */
+  var chips = document.querySelectorAll('.chip');
+  var modules = document.querySelectorAll('#moduleGrid .module');
+  var emptyHint = document.getElementById('emptyHint');
+  function applyFilter(val){
+    var shown = 0;
+    modules.forEach(function(m){
+      var match = (val === 'all' || m.dataset.cat === val);
+      m.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyHint.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.dataset.filter);
+      document.getElementById('moduleSearch').value = '';
+    });
+  });
+
+  /* search */
+  var searchInput = document.getElementById('moduleSearch');
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      applyFilter('all');
+      return;
+    }
+    var shown = 0;
+    modules.forEach(function(m){
+      var text = (m.textContent + ' ' + m.dataset.cat).toLowerCase();
+      var match = text.indexOf(q) > -1;
+      m.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyHint.hidden = shown !== 0;
+    chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-selected','false'); });
+  });
+
+  /* download buttons */
+  document.querySelectorAll('.dl-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var app = btn.dataset.app;
+      btn.textContent = '已开始';
+      btn.classList.add('done');
+      toast('正在准备 ' + app + '，请留意浏览器下载提示');
+      setTimeout(function(){
+        btn.textContent = btn.dataset.app.indexOf('链接') > -1 ? '获取链接' : '重新下载';
+        btn.classList.remove('done');
+      }, 4000);
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('下载页链接已复制到剪贴板'); },
+        function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title:'九一软装下载官网', text:'软装设计软件与客户端下载', url:url});
+    }else{
+      toast('分享链接：' + url);
+    }
+  });
+
+  /* report modal */
+  var modal = document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click', function(){ modal.classList.add('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close-modal')) modal.classList.remove('show');
+  });
+  modal.querySelector('[data-send-feedback]').addEventListener('click', function(){
+    modal.classList.remove('show');
+    toast('反馈已提交，我们会尽快回复');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* news expand */
+  document.querySelectorAll('.news-item .more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var detail = btn.previousElementSibling;
+      var open = detail.hidden === false;
+      detail.hidden = open;
+      btn.textContent = open ? '展开详情' : '收起详情';
+    });
+  });
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* active nav on scroll */
+  var sections = ['features','modules','download','flow','news','faq'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 130;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
